@@ -1,8 +1,8 @@
-# ☕ The All-Nighter Express - Starter Files
+# The All-Nighter Express - Starter Files
 
 Welcome! These are your starter files for building a Coffee Shop REST API with database integration.
 
-## 🎯 Your Mission
+##Your Mission
 
 Build a complete REST API that allows users to:
 - View the coffee shop menu
@@ -10,7 +10,7 @@ Build a complete REST API that allows users to:
 - Track order status
 - Manage the menu (admin features)
 
-## 🚀 Setup Instructions
+##  Setup Instructions
 
 1. **Install dependencies:**
    ```bash
@@ -25,7 +25,7 @@ Build a complete REST API that allows users to:
 3. **Test your API:**
    Open `http://localhost:3000` in your browser
 
-## 📝 What You Need to Build
+##  What You Need to Build
 
 ### Phase 1: Basic GET Endpoints (First 30 minutes)
 - [ ] GET `/api/drinks` - Return all drinks
@@ -76,7 +76,7 @@ await db.write();  // Don't forget this!
 - `404` - Not Found
 - `500` - Server Error
 
-## 🧪 Testing Your API
+## Testing Your API
 
 ### Using the Frontend:
 Just use the web interface at `http://localhost:3000`
@@ -96,7 +96,7 @@ Content-Type: application/json
 }
 ```
 
-## 📁 Files Provided
+## Files Provided
 
 - `server.js` - Your backend (has TODOs for you to complete)
 - `package.json` - Dependencies already configured
@@ -106,7 +106,7 @@ Content-Type: application/json
 
 **Note:** The frontend is complete! You only need to build the backend endpoints.
 
-## 🆘 Need Help?
+## Need Help?
 
 ### Common Issues:
 
@@ -122,7 +122,7 @@ Content-Type: application/json
 **"Port 3000 already in use"**
 → Stop the old server or change the PORT number
 
-## 🎓 Learning Checklist
+## Learning Checklist
 
 By the end of this project, you should understand:
 - [ ] How to connect Express to a database
@@ -131,7 +131,7 @@ By the end of this project, you should understand:
 - [ ] How to validate user input
 - [ ] How to test APIs with a frontend
 
-## 🏆 Success Criteria
+##  Success Criteria
 
 Your API is complete when:
 1. Users can view the menu in their browser
@@ -140,4 +140,4 @@ Your API is complete when:
 4. Data persists after restarting the server
 5. Errors are handled gracefully
 
-**Good luck! ☕ Let's build something awesome!**
+**Good luck! Let's build something awesome!**
