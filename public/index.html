@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The All-Nighter Express</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>The All-Nighter Express</h1>
+    <p>Campus Coffee Shop Management System</p>
+  </header>
+
+  <main>
+    <!-- Menu Display -->
+    <section id="menu-section">
+      <h2>Menu</h2>
+      <button onclick="loadDrinks()">Refresh Menu</button>
+      <div id="drinks-list"></div>
+    </section>
+
+    <!-- Order Form -->
+    <section id="order-section">
+      <h2>Place Order</h2>
+      <form id="order-form">
+        <input 
+          type="text" 
+          id="customer-name" 
+          placeholder="Your name" 
+          required
+        />
+        
+        <select id="drink-select" required>
+          <option value="">Choose a drink...</option>
+        </select>
+        
+        <select id="size-select">
+          <option value="small">Small</option>
+          <option value="medium" selected>Medium</option>
+          <option value="large">Large</option>
+        </select>
+        
+        <textarea 
+          id="special-instructions" 
+          placeholder="Special instructions (optional)"
+          rows="3"
+        ></textarea>
+        
+        <button type="submit">Place Order</button>
+      </form>
+      <div id="message"></div>
+    </section>
+
+    <!-- Orders Display -->
+    <section id="orders-section">
+      <h2>Recent Orders</h2>
+      <button onclick="loadOrders()">Refresh Orders</button>
+      <div id="orders-list"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
